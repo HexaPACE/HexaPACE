@@ -6,6 +6,11 @@ I build scalable web applications using Laravel while combining UI/UX, photograp
 
 ---
 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=HexaPACE&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=HexaPACE&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=HexaPACE&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
 ## 🚀 About Me
 
 - 💻 Full Stack Web Developer
